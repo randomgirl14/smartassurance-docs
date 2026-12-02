@@ -1,0 +1,27 @@
+@"
+# Maven
+backend/target/
+*.jar
+*.war
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.classpath
+*.project
+*.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+*.env
+backend/src/main/resources/application-local.properties
+
+# Logs
+*.log
+logs/
+"@ | Out-File -FilePath .\.gitignore -Encoding utf8
